@@ -1,5 +1,31 @@
 [
   {
+    "id": "pmyka5oi8j2e8sv",
+    "year": 1940,
+    "countyNumber": "3",
+    "countyName": "Knox",
+    "colors": "Black",
+    "fontColor": "Orange",
+    "type": "Farm Truck",
+    "serial": "3F/1-551",
+    "lowSerialNumber": false,
+    "photoUrl": "assets/img/plates/p-mxcae8iz944c59.jpg",
+    "dateAdded": "2026-12-06T20:21:22.063Z"
+  },
+  {
+    "id": "pmxurvqe0kebyrj",
+    "year": 1940,
+    "countyNumber": "39",
+    "countyName": "Dickson",
+    "colors": "Black",
+    "fontColor": "Orange",
+    "type": "Truck",
+    "serial": "39P/1-38",
+    "lowSerialNumber": true,
+    "photoUrl": "assets/img/plates/p-mxcabyp6a9bd27.jpg",
+    "dateAdded": "2026-12-06T20:19:35.743Z"
+  },
+  {
     "id": "pmbf6ish48y6mm2",
     "year": 1950,
     "countyNumber": "4",
