@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tally — Tenn95</title>
+<meta name="description" content="Explore Tennessee license plate counts by county, type, and year in the Tenn95 community archive.">
+<link rel="canonical" href="https://tenn95.com/tally.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tenn95">
+<meta property="og:title" content="Tally — Tenn95">
+<meta property="og:description" content="Explore the plates represented in the Tenn95 community archive.">
+<meta property="og:url" content="https://tenn95.com/tally.html">
+<meta property="og:image" content="https://tenn95.com/assets/img/tenn95-logo.png">
+<meta name="theme-color" content="#1B2A41">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+<script data-goatcounter="https://tenn95.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body data-page="tally">
+<header class="site-header" data-site-header></header>
+
+<main>
+  <section class="metrics-hero">
+    <div class="metrics-hero-inner">
+      <div>
+        <p class="metrics-eyebrow">The Tenn95 collection / by the numbers</p>
+        <h1>Every plate<br>tells part of <span>the story.</span></h1>
+        <p class="metrics-intro">Explore the counties, types, and years represented in our growing Tennessee plate archive.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="metrics-body">
+    <aside class="metrics-notice">
+      <span class="metrics-notice-icon" aria-hidden="true">i</span>
+      <div><strong>A snapshot, not a census.</strong> These counts only reflect plates found and added to this site. This is not a scientific sample, and we cannot know how many plates remain in the wild. A low count does not prove a plate is rare, and a high count does not prove it is common.</div>
+    </aside>
+
+    <div id="metrics-status" class="metrics-status" role="status" aria-live="polite">Loading the archive tally…</div>
+    <div id="metrics-content" hidden>
+      <section aria-labelledby="overview-heading">
+        <div class="metrics-section-heading">
+          <div><p class="metrics-kicker">01 / Collection overview</p><h2 id="overview-heading">The archive at a glance</h2></div>
+        </div>
+        <div class="metrics-stat-grid">
+          <div class="metrics-stat"><span>Plates in the archive</span><strong id="metric-total">—</strong></div>
+          <div class="metrics-stat"><span>Counties represented</span><strong id="metric-counties">—</strong></div>
+          <div class="metrics-stat"><span>Plate types</span><strong id="metric-types">—</strong></div>
+          <div class="metrics-stat"><span>Years represented</span><strong id="metric-years">—</strong></div>
+        </div>
+      </section>
+
+      <section class="metrics-section" aria-labelledby="county-heading">
+        <div class="metrics-section-heading">
+          <div><p class="metrics-kicker">02 / County report</p><h2 id="county-heading">Across Tennessee</h2></div>
+        </div>
+        <div class="metrics-two-col">
+          <article class="metrics-panel">
+            <div class="metrics-panel-head"><div><p class="metrics-panel-label">More represented</p><h3>Leading counties</h3></div><span class="metrics-panel-number">01</span></div>
+            <p class="metrics-panel-copy">The highest counts in the collection.</p>
+            <ol id="county-most" class="metrics-bars"></ol>
+          </article>
+          <article class="metrics-panel">
+            <div class="metrics-panel-head"><div><p class="metrics-panel-label">Less represented</p><h3>Fewer on record</h3></div><span class="metrics-panel-number">02</span></div>
+            <p class="metrics-panel-copy">The lowest counts among counties represented.</p>
+            <ol id="county-least" class="metrics-bars"></ol>
+          </article>
+        </div>
+        <details class="metrics-details">
+          <summary>View all represented counties <span aria-hidden="true">+</span></summary>
+          <p>Counts are individual archive records. Counties with no named records are not included.</p>
+          <div id="county-all" class="metrics-directory"></div>
+        </details>
+        <p class="metrics-footnote">County numbers are the most frequently recorded prefixes for each county in the archive; tied prefixes are shown together.</p>
+        <p id="county-excluded" class="metrics-footnote"></p>
+      </section>
+
+      <section class="metrics-section" aria-labelledby="type-heading">
+        <div class="metrics-section-heading">
+          <div><p class="metrics-kicker">03 / Plate types</p><h2 id="type-heading">What's in the collection</h2></div>
+        </div>
+        <article class="metrics-panel metrics-distribution">
+          <div class="metrics-panel-head"><div><p class="metrics-panel-label">Archive breakdown</p><h3>Plates by type</h3></div><span class="metrics-panel-number">TYPE</span></div>
+          <p class="metrics-panel-copy">Percentages use all archive records, including those without a known type.</p>
+          <ol id="type-list" class="metrics-bars"></ol>
+          <details id="type-more" class="metrics-inline-details">
+            <summary>View all plate types</summary>
+            <ol id="type-rest" class="metrics-bars"></ol>
+          </details>
+          <p id="type-excluded" class="metrics-footnote"></p>
+        </article>
+      </section>
+
+      <section class="metrics-section" aria-labelledby="year-heading">
+        <div class="metrics-section-heading">
+          <div><p class="metrics-kicker">04 / Through the years</p><h2 id="year-heading">A timeline of finds</h2></div>
+        </div>
+        <article class="metrics-panel">
+          <div class="metrics-panel-head"><div><p class="metrics-panel-label">Year by year</p><h3>Plates by year</h3></div><span class="metrics-panel-number">YEAR</span></div>
+          <p class="metrics-panel-copy">Only years with at least one record are shown; years without a record are not proof that no plates survive.</p>
+          <ol id="year-list" class="metrics-year-grid"></ol>
+          <p id="year-excluded" class="metrics-footnote"></p>
+        </article>
+      </section>
+      <div class="metrics-close"><div><p class="metrics-kicker">Keep exploring</p><h2>There's more behind every number.</h2><p>Browse the plates and discover the details for yourself.</p></div><a href="archives.html" class="cta-primary">Explore the archive →</a></div>
+    </div>
+  </div>
+</main>
+
+<footer data-site-footer></footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/metrics.js"></script>
+</body>
+</html>

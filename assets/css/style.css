@@ -224,6 +224,67 @@ footer .tristar-icon{width:20px; height:20px;}
 .community-block{max-width:560px; margin:0 auto; text-align:center; padding:70px 32px;}
 .community-block p{margin:16px 0 28px; color:#5c5646;}
 
+/* ---------- ARCHIVE METRICS ---------- */
+.metrics-hero{background:var(--navy); color:var(--white); border-bottom:5px solid var(--gold); overflow:hidden;}
+.metrics-hero-inner{max-width:1180px; margin:0 auto; padding:56px 32px 64px;}
+.metrics-eyebrow,.metrics-kicker{font-size:11px; font-weight:700; letter-spacing:0.13em; text-transform:uppercase; color:var(--red);}
+.metrics-eyebrow{color:var(--gold); margin-bottom:16px;}
+.metrics-hero h1{font-size:clamp(36px, 5vw, 58px); line-height:1.04; color:var(--white); letter-spacing:0.01em;}
+.metrics-hero h1 span{color:var(--gold);}
+.metrics-intro{max-width:560px; margin-top:18px; color:var(--cream-soft); font-size:16px;}
+.metrics-body{max-width:1180px; margin:0 auto; padding:0 32px 68px;}
+.metrics-notice{display:flex; gap:15px; align-items:flex-start; background:#fff9e9; border:1px solid var(--line); border-left:4px solid var(--gold); padding:18px 20px; margin:28px 0 42px; color:#514a39; font-size:13px; line-height:1.65;}
+.metrics-notice strong{color:var(--navy);}
+.metrics-notice-icon{flex:0 0 24px; width:24px; height:24px; border:1px solid var(--gold); border-radius:50%; text-align:center; color:var(--navy); font-weight:700; line-height:22px;}
+.metrics-status{padding:24px; margin-bottom:32px; border:1px solid var(--line); background:var(--white); color:var(--navy);}
+.metrics-section{margin-top:58px;}
+.metrics-section-heading{display:flex; justify-content:space-between; align-items:end; gap:20px; margin-bottom:21px;}
+.metrics-section-heading h2{font-size:28px; line-height:1.15; margin-top:6px;}
+.metrics-stat-grid{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px;}
+.metrics-stat{background:var(--white); border:1px solid var(--line); border-top:3px solid var(--navy); border-radius:4px; padding:19px 20px; display:flex; flex-direction:column; gap:4px;}
+.metrics-stat span{font-size:11px; font-weight:700; color:#625b4b; text-transform:uppercase; letter-spacing:.05em;}
+.metrics-stat strong{font-family:'Oswald',sans-serif; color:var(--navy); font-size:36px; line-height:1.25;}
+.metrics-two-col{display:grid; grid-template-columns:1fr 1fr; gap:18px;}
+.metrics-panel{min-width:0; background:var(--white); border:1px solid var(--line); border-radius:5px; padding:25px; box-shadow:0 4px 12px rgba(27,42,65,.04);}
+.metrics-panel-head{display:flex; justify-content:space-between; gap:16px; align-items:start;}
+.metrics-panel-label{color:var(--red); font-size:10px; text-transform:uppercase; letter-spacing:.1em; font-weight:700;}
+.metrics-panel h3{font-size:21px; margin-top:3px;}
+.metrics-panel-number{font-family:'Oswald',sans-serif; font-size:17px; color:#9b8a68; letter-spacing:.08em;}
+.metrics-panel-copy{font-size:13px; color:#625b4b; margin:8px 0 22px;}
+.metrics-bars{list-style:none; display:grid; gap:14px;}
+.metrics-bar-label{display:flex; justify-content:space-between; align-items:baseline; gap:12px; font-size:13px; margin-bottom:6px;}
+.metrics-bar-label span{overflow-wrap:anywhere;}
+.metrics-link{color:var(--navy); text-decoration:underline; text-decoration-color:var(--gold); text-underline-offset:3px; overflow-wrap:anywhere;}
+.metrics-link:hover{color:var(--red); text-decoration-color:var(--red);}
+.metrics-bar-label strong{white-space:nowrap; color:var(--navy); font-size:12px; font-variant-numeric:tabular-nums;}
+.metrics-bar-track,.metrics-year-track{height:7px; background:#e8dfcb; border-radius:5px; overflow:hidden;}
+.metrics-bar-track span,.metrics-year-track span{display:block; height:100%; min-width:2px; background:var(--navy); border-radius:5px;}
+.metrics-two-col .metrics-panel:nth-child(2) .metrics-bar-track span{background:var(--red);}
+.metrics-distribution .metrics-bar-track span{background:var(--red);}
+.metrics-details{margin-top:16px; background:var(--white); border:1px solid var(--line); border-radius:5px; padding:0 20px;}
+.metrics-details summary,.metrics-inline-details summary{cursor:pointer; color:var(--navy); font-size:13px; font-weight:700; padding:15px 0;}
+.metrics-details summary span{float:right; color:var(--red); font-size:18px;}
+.metrics-details > p{color:#625b4b; font-size:12px; padding-bottom:14px;}
+.metrics-directory{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:0 28px; padding-bottom:20px;}
+.metrics-directory > div{display:flex; justify-content:space-between; gap:12px; padding:8px 0; border-top:1px solid #eee5d3; font-size:13px;}
+.metrics-directory strong{color:var(--navy); font-variant-numeric:tabular-nums;}
+.metrics-inline-details{margin-top:10px;}
+.metrics-inline-details summary{color:var(--red);}
+.metrics-inline-details .metrics-bars{margin:4px 0 16px;}
+.metrics-footnote{font-size:12px; color:#625b4b; margin-top:16px;}
+.metrics-year-grid{list-style:none; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px 28px;}
+.metrics-year-grid li{display:grid; grid-template-columns:1fr auto; gap:6px; font-size:13px;}
+.metrics-year-grid strong{color:var(--navy); font-size:12px; font-variant-numeric:tabular-nums;}
+.metrics-year-track{grid-column:1/-1; height:5px;}
+.metrics-year-track span{background:var(--gold);}
+.metrics-no-data{color:#625b4b; font-size:13px;}
+.metrics-close{margin-top:58px; background:var(--navy); color:var(--cream-soft); padding:30px; border-left:5px solid var(--gold); display:flex; justify-content:space-between; align-items:center; gap:24px;}
+.metrics-close .metrics-kicker{color:var(--gold);}
+.metrics-close h2{color:var(--white); font-size:24px; margin:5px 0;}
+.metrics-close p:last-child{font-size:14px;}
+.metrics-close .cta-primary{white-space:nowrap; padding:12px 20px; font-size:14px;}
+.metrics-body summary:focus-visible,.metrics-body a:focus-visible{outline:3px solid var(--red); outline-offset:3px;}
+
 @media (max-width:860px){
   .site-header{flex-direction:column; gap:14px;}
   nav.main-nav{gap:18px; font-size:12px;}
@@ -243,4 +304,20 @@ footer .tristar-icon{width:20px; height:20px;}
   .featured-event-date{max-width:120px;}
   .featured-event-content h1{font-size:25px;}
   .featured-event-details{grid-template-columns:1fr;}
+  .metrics-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .metrics-year-grid{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+
+@media (max-width:600px){
+  nav.main-nav{flex-wrap:wrap; justify-content:center; gap:8px 16px;}
+  .flinks{flex-wrap:wrap; gap:8px 18px;}
+  .metrics-hero-inner{padding:38px 20px 42px;}
+  .metrics-body{padding:0 18px 48px;}
+  .metrics-notice{margin:20px 0 32px;}
+  .metrics-section{margin-top:42px;}
+  .metrics-section-heading{display:block;}
+  .metrics-two-col{grid-template-columns:1fr;}
+  .metrics-panel{padding:20px;}
+  .metrics-directory,.metrics-year-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px 18px;}
+  .metrics-close{align-items:flex-start; flex-direction:column; padding:24px;}
 }

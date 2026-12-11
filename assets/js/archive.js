@@ -40,8 +40,14 @@ function normalizePlate(p){
     }).filter(Boolean);
     county = names.join(', ');
   }
+  county = county.trim();
   if (!county && p.countyNumber) county = `County ${p.countyNumber}`;
   out._countyName = county || '';
+  if (typeof p.type === 'string') out.type = p.type.trim();
+  if ((typeof p.year === 'number' || typeof p.year === 'string') && String(p.year).trim()) {
+    const year = Number(p.year);
+    if (Number.isInteger(year) && year > 0) out.year = year;
+  }
 
   // Normalize colors: accept string like "Black, White" or an array
   if (Array.isArray(p.colors)) out._colors = p.colors.filter(Boolean);
@@ -269,9 +275,15 @@ function renderActiveChips(){
   if (state.lowSerialNumber) chips.push(['lowSerialNumber', 'true', 'Low Serial Number']);
 
   const el = document.getElementById('active-filters');
-  el.innerHTML = chips.map(([group, val, label]) =>
-    `<div class="chip" data-group="${group}" data-value="${val}">${label} ✕</div>`
-  ).join('');
+  el.replaceChildren();
+  chips.forEach(([group, val, label]) => {
+    const chip = document.createElement('div');
+    chip.className = 'chip';
+    chip.dataset.group = group;
+    chip.dataset.value = val;
+    chip.textContent = `${label} ✕`;
+    el.appendChild(chip);
+  });
 
   el.querySelectorAll('.chip').forEach(chip => {
     chip.addEventListener('click', () => {
@@ -377,7 +389,7 @@ function initFilterToggle(){
 
 async function init(){
   try {
-    const res = await fetch('data/plates.json');
+    const res = await fetch('data/plates.json', { cache: 'no-cache' });
     allPlates = await res.json();
   } catch (err) {
     allPlates = [];
@@ -394,6 +406,10 @@ async function init(){
     state.q = qParam;
     document.getElementById('search-input').value = qParam;
   }
+  [['county', 'counties'], ['type', 'types'], ['year', 'years']].forEach(([param, group]) => {
+    const value = params.get(param);
+    if (value) state[group].add(value);
+  });
 
   render();
 

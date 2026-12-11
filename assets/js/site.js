@@ -15,6 +15,7 @@ function renderHeader(activePage){
   const pages = [
     {id:'home', label:'Home', href:'index.html'},
     {id:'archives', label:'Archives', href:'archives.html'},
+    {id:'tally', label:'Tally', href:'tally.html'},
     {id:'events', label:'Events', href:'events.html'},
     {id:'community', label:'Community', href:'community.html'},
   ];
@@ -39,6 +40,7 @@ function renderFooter(){
       <div>A community archive for Tennessee license plate collectors.</div>
       <div class="flinks">
         <a href="archives.html">Archives</a>
+        <a href="tally.html">Tally</a>
         <a href="events.html">Events</a>
         <a href="community.html">Community</a>
       </div>

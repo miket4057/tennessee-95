@@ -7,6 +7,7 @@ Source for tenn95.com — a searchable community archive of Tennessee license pl
 ```
 index.html          Homepage
 archives.html        The searchable/filterable plate archive
+tally.html           Archive counts by county, type, and year
 events.html          Upcoming events
 community.html       Link to the Facebook group
 
@@ -14,6 +15,7 @@ assets/css/style.css  All site styling (design tokens at the top)
 assets/js/site.js     Shared header/footer + analytics helper
 assets/js/home.js     Homepage data rendering
 assets/js/archive.js  Archive search/filter/sort/pagination
+assets/js/metrics.js  Archive metrics and breakdowns
 assets/js/events.js   Events page rendering
 assets/img/           Logo, and synced plate photos (assets/img/plates/)
 
@@ -36,6 +38,15 @@ block that for local files. Use a local server instead:
   `index.html` → "Open with Live Server"
 - **Or**, from the project folder: `npx serve` (requires Node) and open
   the URL it prints
+
+The Tally page reads `data/plates.json` in the browser and recalculates its
+counts each time it loads. Its counts describe records in this archive, not
+estimates of how many plates exist or survive. County, type, and year links
+open the archive with the corresponding exact filter selected.
+County labels use the most frequently recorded prefix for that county, showing
+ties together; missing or invalid prefixes are omitted from this calculation.
+Missing or N/A county and type values and missing or invalid years are excluded
+from their respective breakdowns and reported separately.
 
 ## Adding plates (Airtable sync)
 

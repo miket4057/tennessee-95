@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tenn95 Plate Manager</title>
+<link rel="stylesheet" href="/vendor/tabulator/css/tabulator.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bar">
+  <h1>Tenn95 Plate Manager</h1>
+  <input id="search" type="search" placeholder="Search all columns…" autocomplete="off">
+  <span class="count" id="count"></span>
+  <span class="spacer"></span>
+  <button id="btn-add">+ Add plate</button>
+  <button id="btn-checks">Checks</button>
+  <button id="btn-save" class="primary" disabled>Save</button>
+  <button id="btn-publish" disabled>Publish</button>
+</header>
+
+<div class="hint">
+  Drag photos anywhere to add new plates · drop a photo on an existing row to replace its photo ·
+  click a cell and type to edit · paste from Excel · ⌘Z undo · ⌘S save
+</div>
+
+<div id="grid"></div>
+
+<div id="dropzone" hidden><div>Drop photos to add plates<br><small>Drop on a row to replace that plate's photo</small></div></div>
+<div id="toast" hidden></div>
+
+<dialog id="dlg-form">
+  <form method="dialog" id="plate-form">
+    <h2>Add plate</h2>
+    <div class="form-grid">
+      <div class="photo-field">
+        <span class="field-title">Photo</span>
+        <div id="f-drop" class="f-drop" role="button" tabindex="0">
+          <img id="f-preview" alt="" hidden>
+          <span id="f-prompt">Drop a photo here or click to choose</span>
+        </div>
+        <input id="f-file" type="file" accept="image/*,.heic,.heif" hidden>
+      </div>
+      <div class="fields">
+        <label>Year <input id="f-year" type="number" min="1900" max="2100"></label>
+        <label>County <input id="f-county" list="dl-county" autocomplete="off"></label>
+        <label>County prefix <input id="f-prefix" autocomplete="off"></label>
+        <label>Plate color <input id="f-colors" list="dl-colors" autocomplete="off"></label>
+        <label>Font color <input id="f-font" list="dl-font" autocomplete="off"></label>
+        <label>Type <input id="f-type" list="dl-type" autocomplete="off"></label>
+        <label>Serial <input id="f-serial" autocomplete="off"></label>
+        <label class="check"><input id="f-low" type="checkbox"> Low serial number</label>
+      </div>
+    </div>
+    <datalist id="dl-county"></datalist>
+    <datalist id="dl-colors"></datalist>
+    <datalist id="dl-font"></datalist>
+    <datalist id="dl-type"></datalist>
+    <p id="f-error" class="error" hidden></p>
+    <div class="actions">
+      <button type="button" id="f-cancel">Cancel</button>
+      <button type="button" id="f-next">Add &amp; next</button>
+      <button type="button" id="f-add" class="primary">Add plate</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="dlg-photo">
+  <img id="lightbox" alt="">
+  <div class="actions">
+    <button type="button" id="p-replace">Replace photo…</button>
+    <button type="button" id="p-close" class="primary">Close</button>
+  </div>
+  <input id="p-file" type="file" accept="image/*" hidden>
+</dialog>
+
+<dialog id="dlg-checks">
+  <h2>Checks</h2>
+  <div id="checks-body"></div>
+  <div class="actions"><button type="button" id="c-close" class="primary">Close</button></div>
+</dialog>
+
+<script src="/vendor/tabulator/js/tabulator.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
