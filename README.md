@@ -50,6 +50,10 @@ ties together; missing or invalid prefixes are omitted from this calculation.
 Missing or N/A county and type values and missing or invalid years are excluded
 from their respective breakdowns and reported separately.
 
+Link previews use `assets/img/tenn95-share.png`, an opaque 1200×630 version
+of the logo. Update the Open Graph and Twitter image URLs in each page when
+replacing it; sharing services may cache previews after deployment.
+
 ## Adding plates (Airtable sync)
 
 1. Add/edit plates in Airtable as usual.
