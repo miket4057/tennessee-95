@@ -31,7 +31,7 @@ function metricNumber(value){
 function metricLink(name, filter, label = name){
   const link = document.createElement('a');
   link.className = 'metrics-link';
-  link.href = `archives.html?${new URLSearchParams({ [filter]: name })}`;
+  link.href = `archives.html?${new URLSearchParams({ [filter]: name, v: 'tally-1' })}`;
   link.textContent = label;
   return link;
 }

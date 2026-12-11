@@ -43,6 +43,8 @@ The Tally page reads `data/plates.json` in the browser and recalculates its
 counts each time it loads. Its counts describe records in this archive, not
 estimates of how many plates exist or survive. County, type, and year links
 open the archive with the corresponding exact filter selected.
+The Tally links and archive script use a matching version query to avoid
+cached older archive code; update both versions when changing this contract.
 County labels use the most frequently recorded prefix for that county, showing
 ties together; missing or invalid prefixes are omitted from this calculation.
 Missing or N/A county and type values and missing or invalid years are excluded

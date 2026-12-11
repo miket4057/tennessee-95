@@ -90,10 +90,10 @@ test('links target exact archive filters and metrics update with new data', asyn
   };
   const first = await load();
   assert.equal(first.getElementById('county-most').children[0].children[0].children[0].textContent, 'Van Buren (80)');
-  assert.equal(first.getElementById('county-most').children[0].children[0].children[0].href, 'archives.html?county=Van+Buren');
-  assert.equal(first.getElementById('county-all').children[0].children[0].href, 'archives.html?county=Van+Buren');
-  assert.equal(first.getElementById('type-list').children[0].children[0].children[0].href, 'archives.html?type=Farm+Truck');
-  assert.equal(first.getElementById('year-list').children[0].children[0].href, 'archives.html?year=1951');
+  assert.equal(first.getElementById('county-most').children[0].children[0].children[0].href, 'archives.html?county=Van+Buren&v=tally-1');
+  assert.equal(first.getElementById('county-all').children[0].children[0].href, 'archives.html?county=Van+Buren&v=tally-1');
+  assert.equal(first.getElementById('type-list').children[0].children[0].children[0].href, 'archives.html?type=Farm+Truck&v=tally-1');
+  assert.equal(first.getElementById('year-list').children[0].children[0].href, 'archives.html?year=1951&v=tally-1');
   plates.push({ countyName: 'Van Buren', type: 'Farm Truck', year: 1951 });
   const second = await load();
   assert.equal(second.getElementById('metric-total').textContent, '2');
@@ -113,5 +113,5 @@ test('county labels use the most frequent valid prefix and show ties', () => {
   ]);
   const labels = document.getElementById('county-all').children.map(entry => entry.children[0]);
   assert.deepEqual(labels.map(label => label.textContent), ['Washington (6)', 'Tie (8 / 9)', 'Lincoln']);
-  assert.equal(labels[0].href, 'archives.html?county=Washington');
+  assert.equal(labels[0].href, 'archives.html?county=Washington&v=tally-1');
 });
